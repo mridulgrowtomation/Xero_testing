@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/User/.claude/projects/c--Users-User-growtomation-SalesForceResearch/memory/**)",
+      "Bash(cd \"c:/Users/User/growtomation\"; echo \"=== growtomation top level ===\"; ls -la; echo; echo \"=== SalesForceResearch recursive ===\"; find \"c:/Users/User/growtomation/SalesForceResearch\" -type f -not -path \"*/node_modules/*\" 2>/dev/null | head -60)",
+      "Read(//c/Users/User/growtomation/**)",
+      "WebFetch(domain:developer.xero.com)",
+      "Bash(XERO_CLIENT_ID=FBF6D489A09E46EBB8204E1093816A99 XERO_CLIENT_SECRET=4e39EenVdpXUVbaZXwVbZH33plPFRiSWPkWK1_CjMLMcmXSZ node test-xero-auth.js)",
+      "WebFetch(domain:login.xero.com)",
+      "Bash(node --env-file=.env test-xero-auth.js)",
+      "Skill(deep-research)",
+      "Skill(deep-research:*)",
+      "WebFetch(domain:duckduckgo.com)",
+      "WebFetch(domain:www.bing.com)",
+      "WebFetch(domain:html.duckduckgo.com)",
+      "WebFetch(domain:help.apideck.com)",
+      "WebFetch(domain:stackoverflow.com)",
+      "WebFetch(domain:www.google.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:docs.codat.io)",
+      "WebFetch(domain:support.databuzz.com.au)",
+      "WebFetch(domain:community.n8n.io)",
+      "WebFetch(domain:www.apideck.com)",
+      "WebFetch(domain:web.archive.org)"
+    ]
+  }
+}
